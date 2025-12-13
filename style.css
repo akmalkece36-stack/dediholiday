@@ -1,0 +1,197 @@
+/* ==== GLOBAL ==== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background:
+        linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+        url("Asset/Socialmedia/bckground.jpg") center/cover no-repeat fixed;
+}
+
+h1, h2, h3, p {
+    margin: 0;
+    padding: 0;
+}
+
+/* ==== HEADER ==== */
+header {
+    background: #0066cc;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+/* ==== CONTAINER ==== */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px 0;
+}
+
+/* ==== CARD ==== */
+.card {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+/* ==== GAMBAR BUS ==== */
+.bus-img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+/* ==== LIST ==== */
+ul {
+    margin-top: 10px;
+}
+
+/* ==== BUTTON ==== */
+.btn {
+    display: inline-block;
+    background: #0066cc;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-top: 12px;
+}
+
+.btn:hover {
+    background: #004f99;
+}
+
+/* ==== FOOTER ==== */
+footer {
+    background: #0066cc;
+    text-align: center;
+    color: white;
+    padding: 10px;
+    margin-top: 30px;
+}
+
+/* ==== SOCIAL MEDIA ==== */
+.social-media {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.social-media img {
+    width: 45px;
+    height: 45px;
+    border-radius: 10px;
+    object-fit: cover;
+    transition: 0.3s ease;
+}
+
+.social-media img:hover {
+    transform: scale(1.1);
+    opacity: 0.8;
+}
+
+/* ==== SLIDER ==== */
+.slider {
+    position: relative;
+    width: 100%;
+    max-width: 600px;
+    overflow: hidden;       /* agar slide rapi */
+    border-radius: 10px;
+    margin: auto;           /* gambar fasilitas berada di tengah */
+    margin-top: 10px;
+}
+
+.slides {
+    display: flex;
+    width: fit-content;
+    transition: transform 0.5s ease-in-out;
+}
+
+.slides img {
+    width: 100%;
+    max-width: 600px;
+    border-radius: 8px;
+}
+
+/* ==== NAV BUTTONS (NEXT / PREV) ==== */
+.nav-btn {
+    position: absolute;
+    top: 45%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,0.4);
+    color: white;
+    border: none;
+    padding: 12px;
+    cursor: pointer;
+    font-size: 20px;
+    border-radius: 50%;
+    transition: 0.2s;
+}
+
+.nav-btn:hover {
+    background: rgba(0,0,0,0.6);
+}
+
+.prev {
+    left: 10px;
+}
+
+.next {
+    right: 10px;
+}
+/* HEADER */
+.main-header {
+    background: #0066cc;
+    padding: 20px;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;      /* sejajar vertikal */
+    justify-content: center;  /* di tengah */
+    gap: 15px;                /* jarak logo & teks */
+}
+
+/* LOGO */
+.logo {
+    width: 70px;
+    height: 70px;          /* wajib sama dengan width */
+    border-radius: 50%;    /* membuat bulat */
+    object-fit: cover;     /* agar tidak gepeng */
+    background: white;     /* opsional: background putih */
+    padding: 3px;          /* opsional: jarak tepi */
+}
+
+/* TEKS */
+.header-text h1 {
+    color: white;
+    margin: 0;
+    font-size: 26px;
+}
+
+.header-text p {
+    color: #e0e0e0;
+    margin: 5px 0 0;
+    font-size: 14px;
+}
+@media (max-width: 600px) {
+    .header-content {
+        flex-direction: row; /* tetap samping */
+        text-align: left;
+    }
+
+    
+    .logo {
+        width: 55px;
+        height: 55px;
+    }
+
+    .header-text h1 {
+        font-size: 22px;
+    }
+}
